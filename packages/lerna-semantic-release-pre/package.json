@@ -7,10 +7,10 @@
   "dependencies": {
     "lerna-semantic-release-utils": "^4.0.0",
     "lerna-semantic-release-io": "^7.0.0",
-    "async": "~2.0.1",
+    "async": "~3.2.6",
     "npmconf": "~2.1.0",
     "rc": "~1.1.0",
-    "semantic-release": "^6.3.1"
+    "semantic-release": "^25.0.3"
   },
   "devDependencies": {
     "mocha": "~3.0.2",
