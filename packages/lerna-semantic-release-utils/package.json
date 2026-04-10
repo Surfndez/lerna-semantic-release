@@ -5,9 +5,9 @@
     "url": "https://github.com/atlassian/lerna-semantic-release/issues"
   },
   "dependencies": {
-    "shelljs": "^0.7.0",
+    "shelljs": "^0.10.0",
     "winston": "^2.2.0",
-    "async": "^2.0.1"
+    "async": "^3.2.6"
   },
   "engines": {
     "node": ">=4",
